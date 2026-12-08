@@ -17,4 +17,4 @@ Berkas: kerajaan_kg.py (data + logika graf), llm.py (klien OpenRouter),
 graphrag_demo.py (ekstraksi, local/global search), mcp_server.py (server MCP),
 mcp_agent.py (agen MCP + DeepSeek).
 
-Slide: GraphRAG_MCP_Silsilah.tex (pdflatex, 2x).
+
